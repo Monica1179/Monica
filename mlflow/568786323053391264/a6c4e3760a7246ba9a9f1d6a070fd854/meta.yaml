@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/a6c4e3760a7246ba9a9f1d6a070fd854/artifacts
+end_time: 1756939136738
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: a6c4e3760a7246ba9a9f1d6a070fd854
+run_name: stylish-shrew-193
+run_uuid: a6c4e3760a7246ba9a9f1d6a070fd854
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756939126163
+status: 3
+tags: []
+user_id: root

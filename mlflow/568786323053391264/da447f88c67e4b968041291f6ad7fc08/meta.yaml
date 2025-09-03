@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/da447f88c67e4b968041291f6ad7fc08/artifacts
+end_time: 1756938659330
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: da447f88c67e4b968041291f6ad7fc08
+run_name: unique-eel-577
+run_uuid: da447f88c67e4b968041291f6ad7fc08
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756938655428
+status: 3
+tags: []
+user_id: root

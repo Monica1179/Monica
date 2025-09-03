@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/533628773481234101/dbadffdb106242ee8339ce3d32e35e18/artifacts
+end_time: 1756939902340
+entry_point_name: ''
+experiment_id: '533628773481234101'
+lifecycle_stage: active
+run_id: dbadffdb106242ee8339ce3d32e35e18
+run_name: grandiose-lamb-731
+run_uuid: dbadffdb106242ee8339ce3d32e35e18
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756939889968
+status: 3
+tags: []
+user_id: root
